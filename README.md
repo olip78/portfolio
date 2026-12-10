@@ -20,14 +20,14 @@ High-level descriptions of commercial projects whose source code and client data
   <br><sub>Python, CatBoost, SciPy/HiGHS, FastAPI, MLflow, Docker Compose, GitLab CI/CD; blue-green application deployment.</sub>
   <br><sub>[Live ML service](http://81.26.188.18:8080) · [Technical report](https://github.com/olip78/industrial-energy-optimization/blob/main/docs/project_report.pdf) · [Service source and CI/CD](https://gitlab.com/olip78/energy-optimization)</sub>
 
-- [Retail Pricing: Forecasts, Experiments and Learning](https://github.com/olip78/retail-pricing)
-  <br><sub>Compared CatBoost with two models that separate baseline demand from price response for 11 juice products. Evaluated forecast accuracy, response stability, and how the models behave when used to optimize prices.</sub>
-  <br><sub>[Part I report](https://github.com/olip78/retail-pricing/blob/main/docs/part_1_historical_data.md)</sub>
-
 - [Dynamic Electricity Pricing in London: A Causal Inference Study](https://github.com/olip78/low-carbon-london)
   <br><sub>Estimated how households responded to price signals in the Low Carbon London trial. Using AIPW and TMLE, we estimated that the 705 dynamic-tariff households drew 9.9% less power during high-price hours than they would have drawn on the flat tariff.</sub>
   <br><sub>Tested whether pre-trial meter readings could identify stronger responders. The X-learner ranked households well for high-price constraint management in cross-validation, but the gain remained uncertain on later events.</sub>
   <br><sub>Developed in collaboration with OpenAI Codex. [Technical report](https://github.com/olip78/low-carbon-london/blob/main/output/pdf/london-tariff-report.pdf)</sub>
+
+- [Retail Pricing: Forecasts, Experiments and Learning](https://github.com/olip78/retail-pricing)
+  <br><sub>Compared CatBoost with two models that separate baseline demand from price response for 11 juice products. Evaluated forecast accuracy, response stability, and how the models behave when used to optimize prices.</sub>
+  <br><sub>[Part I report](https://github.com/olip78/retail-pricing/blob/main/docs/part_1_historical_data.md)</sub>
 
 ## Selected personal projects (2023-2024)
 
