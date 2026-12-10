@@ -27,7 +27,7 @@ High-level descriptions of commercial projects whose source code and client data
 - [Dynamic Electricity Pricing in London: A Causal Inference Study](https://github.com/olip78/low-carbon-london)
   <br><sub>Estimated how households responded to price signals in the Low Carbon London trial. Using AIPW and TMLE, we estimated that the 705 dynamic-tariff households drew 9.9% less power during high-price hours than they would have drawn on the flat tariff.</sub>
   <br><sub>Tested whether pre-trial meter readings could identify stronger responders. The X-learner ranked households well for high-price constraint management in cross-validation, but the gain remained uncertain on later events.</sub>
-  <br><sub>Developed in collaboration with OpenAI Codex. [Technical report (private repository)](https://github.com/olip78/low-carbon-london/blob/main/output/pdf/london-tariff-report.pdf)</sub>
+  <br><sub>Developed in collaboration with OpenAI Codex. [Technical report](https://github.com/olip78/low-carbon-london/blob/main/output/pdf/london-tariff-report.pdf)</sub>
 
 ## Selected personal projects (2023-2024)
 
