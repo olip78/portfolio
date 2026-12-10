@@ -12,6 +12,7 @@ High-level descriptions of commercial projects whose source code and client data
 ## Current personal projects
 
 - [Forecasting and Optimization for Industrial Energy Management](https://github.com/olip78/industrial-energy-optimization)
+  <br>
   <br><sub>End-to-end decision system for an industrial consumer with flexible load, PV generation, battery storage, and access to the German day-ahead and intraday markets.</sub>
   <br><sub>Point and probabilistic forecasting, deterministic and stochastic MILP, model-predictive control, out-of-sample economic replay.</sub>
   <br><sub>Deployed ML service simulating real-time industrial operation on historical data: fresh forecasts, day-ahead planning, hourly MPC and a data/model monitoring dashboard synchronized with Europe/Berlin operating hours.</sub>
