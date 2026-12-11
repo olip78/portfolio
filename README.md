@@ -27,9 +27,7 @@ High-level descriptions of commercial projects whose source code and client data
   <br><sub>Compared CatBoost with two models that separate baseline demand from price response for 11 juice products. Evaluated forecast accuracy, response stability, and how the models behave when used to optimize prices.</sub>
   <br><sub>[Part I report](https://github.com/olip78/retail-pricing/blob/main/docs/part_1_historical_data.md)</sub>
 
-## Selected personal projects (2023-2024)
-
-Earlier personal projects in forecasting, deep learning, and MLOps.
+## Selected earlier personal projects (2023-2024, 2021)
 
 - [End-to-end ML service for multivariate short-term taxi-demand forecasting](https://github.com/olip78/ynyt)
   <br><sub>Ridge baseline with Fourier harmonics (2020); spatio-temporal transformer (2023); PyTorch, FastAPI, MLflow, Docker, Docker Swarm, GitLab CI/CD, scheduled inference</sub>
@@ -38,6 +36,8 @@ Earlier personal projects in forecasting, deep learning, and MLOps.
   <br><sub>Multivariate time series, encoder-decoder spatio-temporal transformer, PyTorch</sub>
 - [VAE for anomaly detection in the IEEE-CIS Fraud Detection challenge](https://github.com/olip78/DGM-for-anomaly-detection)
   <br><sub>Variational autoencoder, anomaly detection, PyTorch</sub>
+- [Retail sales forecasting (Kaggle, 2021)](https://github.com/olip78/Predict_Future_Sales)
+  <br><sub>Forecast monthly sales by product and store using LightGBM, with a separate model for new releases. Ranked 78th out of roughly 12,000 teams at the time.</sub>
 
 ## Advanced applied-ML training projects (2022-2023, 2021)
 
@@ -51,8 +51,6 @@ Selected projects from five two-week assignments completed between November 2022
   <br><sub>Feature store, CausalML, flow-based application</sub>
 - [Dynamic pricing](./hard_ml/dynamic_pricing)
   <br><sub>Bayesian optimization, contextual bandits</sub>
-- [Retail sales forecasting (Kaggle, 2021)](./Predict_Future_Sales)
-  <br><sub>Forecast monthly sales by product and store using LightGBM, with a separate model for new releases. Ranked 78th out of roughly 12,000 teams at the time.</sub>
 
 ## Selected ML engineering training projects (2023)
 
