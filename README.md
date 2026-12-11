@@ -39,7 +39,7 @@ Earlier personal projects in forecasting, deep learning, and MLOps.
 - [VAE for anomaly detection in the IEEE-CIS Fraud Detection challenge](https://github.com/olip78/DGM-for-anomaly-detection)
   <br><sub>Variational autoencoder, anomaly detection, PyTorch</sub>
 
-## Advanced applied-ML training projects (2022-2023)
+## Advanced applied-ML training projects (2022-2023, 2021)
 
 Selected projects from five two-week assignments completed between November 2022 and May 2023 as part of advanced ML training and subsequently refactored.
 
@@ -51,6 +51,8 @@ Selected projects from five two-week assignments completed between November 2022
   <br><sub>Feature store, CausalML, flow-based application</sub>
 - [Dynamic pricing](./hard_ml/dynamic_pricing)
   <br><sub>Bayesian optimization, contextual bandits</sub>
+- [Retail sales forecasting (Kaggle, 2021)](./Predict_Future_Sales)
+  <br><sub>Forecast monthly sales by product and store using LightGBM, with a separate model for new releases. Ranked 78th out of roughly 12,000 teams at the time.</sub>
 
 ## Selected ML engineering training projects (2023)
 
