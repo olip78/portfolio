@@ -1,9 +1,7 @@
 # Data Science Portfolio
 
 ## Selected commercial ML case studies
-
 High-level descriptions of commercial projects whose source code and client data are proprietary.
-
 - [LLM-assisted matching and classification for multilingual laboratory catalogues](./case_studies/laboratory-catalogue-matching.md)
   <br><sub>Structured catalogue matching, LLM-based enrichment, graph-constrained candidate selection, ML reranking, and neural classification</sub>
 - [Browser fingerprinting and identity resolution](./case_studies/browser-fingerprinting.md)
