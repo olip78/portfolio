@@ -39,7 +39,7 @@ High-level descriptions of commercial projects whose source code and client data
 - [Retail sales forecasting (Kaggle, 2021)](https://github.com/olip78/Predict_Future_Sales)
   <br><sub>Forecast monthly sales by product and store using LightGBM, with a separate model for new releases. Ranked 78th out of roughly 12,000 teams at the time.</sub>
 
-## Advanced applied-ML training projects (2022-2023, 2021)
+## Advanced applied-ML training projects (2022-2023)
 
 Selected projects from five two-week assignments completed between November 2022 and May 2023 as part of advanced ML training and subsequently refactored.
 
